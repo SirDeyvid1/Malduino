@@ -14,7 +14,7 @@ El programa ejecuta una secuencia controlada de emulación HID para:
 - **`releaseEverything()` y `stopProgram()`:** Liberan teclas modificadoras y botones del ratón para evitar estados atascados o aperturas accidentales de diálogos como *Guardar como*.
 - **`homeMouse()` y `moveTo()`:** Calibran el origen del cursor y realizan desplazamientos lineales interpolados paso a paso.
 - **`insideCanvas()`:** Valida coordenadas dentro de los límites seguros del lienzo (`CANVAS_LEFT`, `CANVAS_RIGHT`, `CANVAS_TOP`, `CANVAS_BOTTOM`).
-- **`drawRotatedRect()`:** Calcula vertices rotados en 2D mediante funciones trigonométricas (`cos` y `sin`) y rellena el área mediante barridos de líneas paralelas.
+- **`drawRotatedRect()`:** Calcula vértices rotados en 2D mediante funciones trigonométricas (`cos` y `sin`) y rellena el área mediante barridos de líneas paralelas.
 - **`initializeColors()`, `selectBlue()` y `selectSilver()`:** Configuran los valores hexadecimales una sola vez y alternan entre muestras personalizadas evitando reconfiguraciones innecesarias.
 - **`COLOR_TEST_ONLY`:** Permite probar la selección y el relleno de ambos colores antes de ejecutar el logotipo completo.
 
